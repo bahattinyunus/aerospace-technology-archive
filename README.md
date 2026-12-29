@@ -1,8 +1,5 @@
 # 🚀 Feza Arşivi: İnsanlığın En Büyük Macerası
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Uzay ve Havacılık Banner](assets/banner.png)
 
 [![License](https://img.shields.io/github/license/bahattinyunus/UzayveHavac-l-kRepo?style=flat-square&color=blue)](LICENSE)
